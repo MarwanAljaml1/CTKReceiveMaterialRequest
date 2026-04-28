@@ -1,0 +1,49 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\OmarEhmaide\\source\\repos\\CTKReceiveMaterialRequest\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{65783AF4-87F5-4443-A5D9-C1B780F75072}|CTKReceiveMaterialRequest\\CTKReceiveMaterialRequest.csproj|c:\\users\\omarehmaide\\source\\repos\\ctkreceivematerialrequest\\ctkreceivematerialrequest\\processmaterialrequestreceiving .cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{65783AF4-87F5-4443-A5D9-C1B780F75072}|CTKReceiveMaterialRequest\\CTKReceiveMaterialRequest.csproj|solutionrelative:ctkreceivematerialrequest\\processmaterialrequestreceiving .cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 3,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{1c4feeaa-4718-4aa9-859d-94ce25d182ba}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{aa2115a1-9712-457b-9047-dbb71ca2cdd2}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{40ea2e6b-2121-4bb8-a43e-c83c04b51041}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "ProcessMaterialRequestReceiving .cs",
+              "DocumentMoniker": "C:\\Users\\OmarEhmaide\\source\\repos\\CTKReceiveMaterialRequest\\CTKReceiveMaterialRequest\\ProcessMaterialRequestReceiving .cs",
+              "RelativeDocumentMoniker": "CTKReceiveMaterialRequest\\ProcessMaterialRequestReceiving .cs",
+              "ToolTip": "C:\\Users\\OmarEhmaide\\source\\repos\\CTKReceiveMaterialRequest\\CTKReceiveMaterialRequest\\ProcessMaterialRequestReceiving .cs",
+              "RelativeToolTip": "CTKReceiveMaterialRequest\\ProcessMaterialRequestReceiving .cs",
+              "ViewState": "AgIAANEAAAAAAAAAAAAwwO8AAAA7AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-14T14:19:58.56Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
